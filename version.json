@@ -1,13 +1,12 @@
 {
-    "latest_version":  "1.4.5",
-    "version_code":  27,
-    "released_at":  "2026-12-01",
+    "latest_version":  "1.4.6",
+    "version_code":  28,
+    "released_at":  "2026-12-02",
     "changelog":  [
-                      "Apuntes Universitarios de Elite con muestreo completo en clases largas (45-120+ min), Map-Reduce Gemini/Groq, tablas comparativas y diagramas Mermaid blindados",
-                      "Nuevo motor PDF Vectorial A4 (printToPDF en PC y PrintManager en Android) con texto seleccionable, enlaces de indice y numeracion Pagina X de Y",
-                      "5 modalidades de PDF: Apuntes de Elite, Resumen + Chuleta STEM, Autoevaluacion + Solucionario Razonado, Transcripcion Diarizada por Voces y Dossier Completo",
-                      "Indice Tematico Interactivo (TOC) y acordeones nativos de solucionario razonado en pantalla",
-                      "Estacion de grabacion PC siempre visible para grabar otra clase en 1 clic + refuerzo integral de seguridad y Modo Claro"
+                      "Audios largos (71-180 min) sin congelacion ni cierres (Zero-OOM): MediaCodec asincrono en Android, streaming binario en PC/Android y lectura perezosa de bloques",
+                      "Respaldo streaming directo Gemini Files API (Zero-Base64) y ventanas optimizadas para OGG/MP3/WebM",
+                      "Progreso parcial conservado ante limite horario Groq 429 y cero falsas alertas de API key invalida por cuotas temporales",
+                      "Nuevo aviso unico al actualizar recomendando configurar tu propia API Key gratuita en Ajustes (se muestra 1 sola vez)"
                   ],
     "android_apk_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
     "windows_exe_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
