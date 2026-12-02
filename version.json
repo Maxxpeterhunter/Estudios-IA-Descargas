@@ -1,12 +1,12 @@
 {
-    "latest_version":  "1.4.6",
-    "version_code":  28,
+    "latest_version":  "1.4.7",
+    "version_code":  29,
     "released_at":  "2026-12-02",
     "changelog":  [
-                      "Audios largos (71-180 min) sin congelacion ni cierres (Zero-OOM): MediaCodec asincrono en Android, streaming binario en PC/Android y lectura perezosa de bloques",
-                      "Respaldo streaming directo Gemini Files API (Zero-Base64) y ventanas optimizadas para OGG/MP3/WebM",
-                      "Progreso parcial conservado ante limite horario Groq 429 y cero falsas alertas de API key invalida por cuotas temporales",
-                      "Nuevo aviso unico al actualizar recomendando configurar tu propia API Key gratuita en Ajustes (se muestra 1 sola vez)"
+                      "Correccion critica de persistencia en PC Windows: puerto localhost fijo (127.0.0.1:47831) y configuracion persistente en disco (estudios-config.json) para no perder nunca tus API Keys ni la biblioteca al reiniciar",
+                      "Migracion automatica en PC de tus API Keys personales guardadas en sesiones anteriores",
+                      "Audios largos (71-180 min) sin congelacion ni cierres (Zero-OOM) en Android y PC + respaldo Gemini Files API",
+                      "Resiliencia ante cuota gratuita (HTTP 429) y aviso unico de API propia (se muestra 1 sola vez)"
                   ],
     "android_apk_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
     "windows_exe_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
