@@ -1,15 +1,10 @@
 {
-    "latest_version": "1.4.8",
-    "version_code": 30,
-    "released_at": "2026-12-12",
-    "changelog": [
-        "Correccion critica: las antiguas claves compartidas dejaron de funcionar. Ahora la app te avisa al abrirla y te lleva a Claves API para poner tu clave GRATUITA de Google Gemini (aistudio.google.com/app/apikey) o Groq",
-        "Mensajes claros en vez de errores tecnicos: falta tu clave, clave rechazada o servidores de la IA saturados (503, reintenta en 1-2 minutos). Tus grabaciones nunca se pierden",
-        "Activacion de licencia PRO validada en el propio dispositivo (ya no depende del servidor caido)",
-        "Modelos de IA actualizados (retirado un modelo de Groq dado de baja por el proveedor)"
-    ],
-    "android_apk_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
-    "windows_exe_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
-    "windows_portable_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Portable.exe",
-    "release_page_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest"
+    "latest_version":  "1.4.9",
+    "version_code":  31,
+    "released_at":  "2026-12-12",
+    "changelog":  "Asistente para activar la IA gratis en 1 minuto, reintento automatico cuando Google o Groq estan saturados, formulas y resumenes corregidos, aspecto clasico y pantallas adaptadas a movil, tablet y PC.",
+    "android_apk_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
+    "windows_exe_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
+    "windows_portable_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Portable.exe",
+    "release_page_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest"
 }
