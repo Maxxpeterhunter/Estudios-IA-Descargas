@@ -1,8 +1,14 @@
 {
-    "latest_version":  "1.4.9",
-    "version_code":  31,
+    "latest_version":  "1.5.0",
+    "version_code":  32,
     "released_at":  "2026-12-12",
-    "changelog":  "Asistente para activar la IA gratis en 1 minuto, reintento automatico cuando Google o Groq estan saturados, formulas y resumenes corregidos, aspecto clasico y pantallas adaptadas a movil, tablet y PC.",
+    "changelog":  [
+                      "Nueva intro de inicio: el libro se abre y tu voz se convierte en apuntes",
+                      "Animaciones más sobrias y profesionales en pestañas, ventanas y tarjetas",
+                      "Avisos que ya no tapan el menú inferior ni se repiten",
+                      "Arranque en Android sin la imagen blanca de Capacitor",
+                      "Menos consumo de batería: sin ondas animadas de fondo"
+                  ],
     "android_apk_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
     "windows_exe_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
     "windows_portable_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Portable.exe",
