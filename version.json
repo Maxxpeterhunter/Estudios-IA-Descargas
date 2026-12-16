@@ -1,13 +1,15 @@
 {
-    "latest_version":  "1.5.0",
-    "version_code":  32,
-    "released_at":  "2026-12-12",
+    "latest_version":  "1.6.0",
+    "version_code":  33,
+    "released_at":  "2026-12-15",
     "changelog":  [
-                      "Nueva intro de inicio: el libro se abre y tu voz se convierte en apuntes",
-                      "Animaciones más sobrias y profesionales en pestañas, ventanas y tarjetas",
-                      "Avisos que ya no tapan el menú inferior ni se repiten",
-                      "Arranque en Android sin la imagen blanca de Capacitor",
-                      "Menos consumo de batería: sin ondas animadas de fondo"
+                      "Nueva IA para tus apuntes: NVIDIA Nemotron 3 Ultra (550.000 millones de parámetros). Groq o Gemini transcriben la clase y Nemotron redacta los apuntes",
+                      "Si Nemotron no responde, Groq o Gemini redactan los apuntes: nunca pierdes la clase",
+                      "Funciona con una clave gratuita de NVIDIA (nvapi-) o de OpenRouter (sk-or-). Actívala en Ajustes, Claves API",
+                      "Compartir la app por QR o WhatsApp envía ahora el enlace de descarga real",
+                      "Los alumnos ya no ven el antiguo panel de administración",
+                      "Menos batería: la pantalla solo se mantiene encendida al grabar o procesar una clase",
+                      "Biblioteca en el móvil: el título del día ya no sale cortado"
                   ],
     "android_apk_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
     "windows_exe_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
