@@ -1,18 +1,17 @@
 {
-    "latest_version":  "1.6.0",
-    "version_code":  33,
-    "released_at":  "2026-12-15",
-    "changelog":  [
-                      "Nueva IA para tus apuntes: NVIDIA Nemotron 3 Ultra (550.000 millones de parámetros). Groq o Gemini transcriben la clase y Nemotron redacta los apuntes",
-                      "Si Nemotron no responde, Groq o Gemini redactan los apuntes: nunca pierdes la clase",
-                      "Funciona con una clave gratuita de NVIDIA (nvapi-) o de OpenRouter (sk-or-). Actívala en Ajustes, Claves API",
-                      "Compartir la app por QR o WhatsApp envía ahora el enlace de descarga real",
-                      "Los alumnos ya no ven el antiguo panel de administración",
-                      "Menos batería: la pantalla solo se mantiene encendida al grabar o procesar una clase",
-                      "Biblioteca en el móvil: el título del día ya no sale cortado"
-                  ],
-    "android_apk_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
-    "windows_exe_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
-    "windows_portable_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Portable.exe",
-    "release_page_url":  "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest"
+  "latest_version": "1.7.0",
+  "version_code": 34,
+  "released_at": "2026-12-19",
+  "changelog": [
+    "Nueva pantalla de estudio. Graba o sube un archivo y genera tus apuntes desde el mismo panel.",
+    "En el móvil, la barra inferior pasa de siete accesos a cinco. En Cuaderno tienes los apuntes, la transcripción, el resumen, el texto y las tarjetas de repaso.",
+    "En el ordenador puedes ampliar el cuaderno para leer a todo el ancho y volver al audio sin perder la pestaña.",
+    "Mejor contraste en los modos claro y oscuro. La biblioteca distingue entre una búsqueda sin resultados y una biblioteca vacía.",
+    "Si pulsas «Ahora no» al configurar la IA, el asistente no vuelve a interrumpirte al abrir la aplicación. Puedes retomarlo desde «Configurar clave».",
+    "Corregida la doble carga de la clase de ejemplo y la visualización de la onda de audio al volver al micrófono."
+  ],
+  "android_apk_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Nativa.apk",
+  "windows_exe_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Instalador.exe",
+  "windows_portable_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest/download/Estudios-IA-Portable.exe",
+  "release_page_url": "https://github.com/Maxxpeterhunter/Estudios-IA-Descargas/releases/latest"
 }
